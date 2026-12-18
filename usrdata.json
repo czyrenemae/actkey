@@ -23,6 +23,12 @@
     "key": "bernal",
     "expirydate": "31-12-2027",
     "Allowoffline": true
+  },
+  {
+    "device_id": "97b20d735960f771",
+    "key": "javier",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
   }
   
 ]
