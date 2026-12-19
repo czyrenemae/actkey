@@ -26,6 +26,12 @@
   },
   {
     "device_id": "97b20d735960f771",
+    "key": "celocia",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  },
+  {
+    "device_id": "1927477a2975a3b4",
     "key": "javier",
     "expirydate": "31-12-2027",
     "Allowoffline": true
