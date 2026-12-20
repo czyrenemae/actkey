@@ -3,31 +3,36 @@
     "device_id": "ded28c906b8fa6b3",
     "key": "lopez",
     "expirydate": "31-12-2025",
-    "Allowoffline": true
+    "Allowoffline": true,
+    "Notes": "need to pay 100"
   },
   {
     "device_id": "f801a0438dd66b78",
     "key": "bernal",
     "expirydate": "31-12-2027",
-    "Allowoffline": true
+    "Allowoffline": true,
+    "Notes": "PAID"
   },
   {
     "device_id": "97b20d735960f771",
     "key": "javier",
     "expirydate": "31-12-2027",
-    "Allowoffline": true
+        "Allowoffline": true,
+    "Notes": "PAID"
   },
   {
     "device_id": "1927477a2975a3b4",
     "key": "celocia",
     "expirydate": "31-12-2027",
-    "Allowoffline": true
+        "Allowoffline": true,
+    "Notes": "PAID"
   },
   {
     "device_id": "20f5eb7f9de000f4",
     "key": "darling",
     "expirydate": "31-12-2030",
-    "Allowoffline": true
+        "Allowoffline": true,
+    "Notes": "mine"
   }
   
 ]
