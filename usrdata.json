@@ -1,17 +1,4 @@
 [
-  
-  {
-    "device_id": "20f5eb7f9de000f4",
-    "key": "112277",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true
-  },
-  {
-    "device_id": "20f5eb7f9de000f4",
-    "key": "112277",
-    "expirydate": "31-12-2027",
-    "Allowoffline": true
-  },
   {
     "device_id": "ded28c906b8fa6b3",
     "key": "lopez",
@@ -33,6 +20,12 @@
   {
     "device_id": "1927477a2975a3b4",
     "key": "celocia",
+    "expirydate": "31-12-2027",
+    "Allowoffline": true
+  },
+  {
+    "device_id": "20f5eb7f9de000f4",
+    "key": "kokoy",
     "expirydate": "31-12-2027",
     "Allowoffline": true
   }
